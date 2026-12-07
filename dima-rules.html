@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>Правила сообщества — TG Community</title>
+<style>
+:root{--bg:#0b1020;--panel:#131b2e;--panel2:#1a2540;--text:#eef3ff;--muted:#a8b4ce;--line:#2a3858;--accent:#7c9cff;--accent2:#a78bfa;--good:#43c59e;--warn:#f6c76b;--bad:#ff7885;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#1d2b50 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:#a9bdff}button,input,textarea,select{font:inherit}button,.btn{border:0;border-radius:12px;padding:11px 16px;background:linear-gradient(120deg,var(--accent),var(--accent2));color:#081024;font-weight:750;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}button:hover,.btn:hover{filter:brightness(1.08)}button.secondary{background:#263451;color:var(--text);border:1px solid var(--line)}button.danger{background:#542b3a;color:#ffdce1;border:1px solid #804151}
+header{padding:42px 20px 26px;max-width:1180px;margin:auto}.eyebrow{color:#9db2ff;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:800}.hero{display:grid;grid-template-columns:1.5fr .8fr;gap:22px;align-items:center}.hero h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.05;margin:12px 0}.hero p{color:var(--muted);max-width:700px}.hero-card,.card{background:linear-gradient(160deg,#192541,#111a2d);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 16px 40px #0002}.hero-card strong{font-size:2rem;display:block}.hero-card span{color:var(--muted);font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;background:#0b1020eF;backdrop-filter:blur(14px);border-block:1px solid var(--line);padding:10px max(16px,calc((100% - 1140px)/2));display:flex;gap:8px;overflow:auto}
+nav a{white-space:nowrap;color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px;font-size:.92rem}nav a:hover{background:var(--panel2);color:white}
+main{max-width:1180px;margin:28px auto;padding:0 18px 70px}.section{margin:30px 0;scroll-margin-top:85px}.section h2{font-size:1.7rem;margin:0 0 7px}.lead{color:var(--muted);margin:0 0 18px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.four{grid-template-columns:repeat(4,1fr)}.card h3{margin:0 0 8px}.card p,.card li{color:var(--muted)}.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:#c5d2f3;font-size:.78rem;margin:2px}.callout{border-left:4px solid var(--warn);padding:13px 16px;background:#302a1d;border-radius:0 12px 12px 0;color:#f6e5bd;margin:14px 0}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:14px}table{width:100%;border-collapse:collapse;min-width:620px;background:#111a2d}th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line)}th{background:#1b2945;color:#dbe4ff}td{color:var(--muted)}tr:last-child td{border-bottom:0}
+details{background:#141e33;border:1px solid var(--line);border-radius:13px;padding:14px 17px;margin:9px 0}summary{cursor:pointer;font-weight:700}details p,details li{color:var(--muted)}
+form{display:grid;gap:13px}label{font-weight:650;font-size:.92rem;display:grid;gap:6px}input,textarea,select{width:100%;background:#0d1527;color:var(--text);border:1px solid #344565;border-radius:11px;padding:12px;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px #7c9cff22}textarea{min-height:110px;resize:vertical}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.notice{font-size:.88rem;color:var(--muted)}.status{padding:12px;border-radius:12px;background:#12332e;color:#a8f0d7;display:none}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.search{max-width:420px}.rule-list{display:grid;gap:8px}.rule{padding:13px 15px;background:#141e33;border:1px solid var(--line);border-radius:12px}.rule b{display:block}.rule span{color:var(--muted);font-size:.94rem}.footer{border-top:1px solid var(--line);padding:28px 18px;color:var(--muted);text-align:center}.small{font-size:.85rem;color:var(--muted)}.hidden{display:none!important}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.grid,.grid.four{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){header{padding-top:28px}.grid,.grid.two,.grid.four,.form-grid{grid-template-columns:1fr}.card{padding:17px}main{padding-inline:13px}nav{gap:2px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hero">
+  <div><div class="eyebrow">Единый регламент сообщества</div><h1>Правила<br><span style="color:#9db2ff">TG Community</span></h1>
+   <p>Понятные правила для участников, модераторов, администраторов и вице-администраторов. Здесь собраны меры наказания, сроки, требования к персоналу, анкеты и порядок апелляции.</p>
+   <div class="toolbar"><a class="btn" href="#rules">Читать правила</a><a class="btn" href="#forms" style="background:#263451;color:white;border:1px solid #405277">Подать заявку</a></div>
+  </div>
+  <div class="hero-card"><span>Главный принцип</span><strong>Справедливость</strong><span>Одинаковые нарушения — сопоставимые решения. Наказание должно быть обосновано и зафиксировано.</span></div>
+ </div>
+</header>
+<nav aria-label="Основная навигация">
+<a href="#rules">Правила</a><a href="#penalties">Наказания</a><a href="#staff">Персонал</a><a href="#removal">Снятие</a><a href="#forms">Анкеты</a><a href="#appeal">Апелляция</a><a href="#faq">FAQ</a>
+</nav>
+<main>
+<section class="section" id="rules">
+ <h2>1. Правила участников</h2><p class="lead">Правила действуют в чате, комментариях, голосовых комнатах и связанных площадках сообщества.</p>
+ <div class="toolbar"><input class="search" id="ruleSearch" placeholder="Поиск по правилам…" aria-label="Поиск по правилам"></div>
+ <div class="rule-list" id="ruleList">
+  <div class="rule"><b>1. Уважительное общение</b><span>Запрещены оскорбления, травля, унижение, угрозы и провокации конфликтов.</span></div>
+  <div class="rule"><b>2. Спам и флуд</b><span>Не отправляйте повторяющиеся сообщения, бессмысленные цепочки, массовые упоминания и навязчивую рекламу.</span></div>
+  <div class="rule"><b>3. Запрещённый контент</b><span>Нельзя публиковать незаконный, опасный, шокирующий или сексуальный контент, а также материалы, нарушающие правила платформы.</span></div>
+  <div class="rule"><b>4. Реклама и ссылки</b><span>Реклама, приглашения в другие сообщества и реферальные ссылки — только с разрешения администрации.</span></div>
+  <div class="rule"><b>5. Личные данные</b><span>Запрещено публиковать чужие адреса, номера, документы, переписки и другие личные данные без согласия.</span></div>
+  <div class="rule"><b>6. Обход наказаний</b><span>Запрещено обходить мут или бан с другого аккаунта, провоцировать повторное нарушение и мешать разбору жалобы.</span></div>
+  <div class="rule"><b>7. Решения персонала</b><span>Не мешайте работе модерации. Несогласие выражайте через апелляцию, а не через флуд и давление.</span></div>
+  <div class="rule"><b>8. Честность</b><span>Запрещены подделка доказательств, выдача себя за персонал и ложные обвинения.</span></div>
+ </div>
+</section>
+<section class="section" id="penalties">
+ <h2>2. Система наказаний</h2><p class="lead">Ниже — примерная шкала для настройки владельцем сообщества. Учитываются тяжесть, повторность, контекст и доказательства.</p>
+ <div class="callout"><b>Важно:</b> эти сроки — стартовый шаблон, а не универсальный закон Telegram. Владелец сообщества должен утвердить их и опубликовать изменения. За серьёзное нарушение администрация может назначить более строгое ограничение с объяснением причины.</div>
+ <div class="table-wrap"><table><thead><tr><th>Мера</th><th>Типовой срок</th><th>Когда применяется</th><th>Примечание</th></tr></thead><tbody>
+ <tr><td>Устное предупреждение</td><td>Без ограничения</td><td>Первое лёгкое нарушение</td><td>Фиксируется при необходимости</td></tr>
+ <tr><td>Варн (предупреждение)</td><td>30 дней до снятия</td><td>Повторное или заметное нарушение</td><td>3 активных варна — временный мут 24 часа</td></tr>
+ <tr><td>Мут</td><td>15 минут – 1 час</td><td>Флуд, спам, конфликт</td><td>Лёгкое первое нарушение</td></tr>
+ <tr><td>Мут</td><td>6 – 12 часов</td><td>Повторный флуд, оскорбления</td><td>При повторе срок может увеличиться</td></tr>
+ <tr><td>Мут</td><td>1 – 3 дня</td><td>Систематические нарушения</td><td>С указанием причины</td></tr>
+ <tr><td>Временный бан</td><td>1 – 3 дня</td><td>Серьёзное нарушение или обход мута</td><td>Доступ закрыт на срок</td></tr>
+ <tr><td>Временный бан</td><td>7 – 14 дней</td><td>Повторные серьёзные нарушения</td><td>Решение администратора</td></tr>
+ <tr><td>Постоянный бан</td><td>Бессрочно</td><td>Угрозы, доксинг, опасный контент, систематические тяжёлые нарушения</td><td>Доступна апелляция</td></tr>
+ </tbody></table></div>
+ <div class="grid three" style="margin-top:14px">
+  <div class="card"><h3>Варн</h3><p>Запись о нарушении. В шаблоне действует 30 дней, затем истекает автоматически или снимается администратором.</p></div>
+  <div class="card"><h3>Мут</h3><p>Временный запрет писать сообщения. Срок и причина должны быть сообщены участнику.</p></div>
+  <div class="card"><h3>Бан</h3><p>Ограничение доступа. Постоянный бан применяется только за тяжёлые случаи или систематические нарушения.</p></div>
+ </div>
+</section>
+<section class="section" id="staff">
+ <h2>3. Должности и обязанности</h2><p class="lead">Полномочия выдаются по необходимости. Доступ к инструментам должен соответствовать роли.</p>
+ <div class="grid">
+  <div class="card"><h3>Участник</h3><span class="pill">Базовая роль</span><ul><li>Соблюдает правила</li><li>Может сообщать о нарушениях</li><li>Может подать апелляцию</li></ul></div>
+  <div class="card"><h3>Модератор</h3><span class="pill">Порядок в чате</span><ul><li>Выдаёт предупреждения и муты в пределах регламента</li><li>Собирает доказательства</li><li>Не злоупотребляет правами</li><li>Передаёт сложные случаи администрации</li></ul></div>
+  <div class="card"><h3>Администратор</h3><span class="pill">Управление</span><ul><li>Рассматривает сложные нарушения и апелляции</li><li>Контролирует модераторов</li><li>Утверждает решения и следит за журналом наказаний</li><li>Не раскрывает служебные данные</li></ul></div>
+  <div class="card"><h3>Вице-модератор</h3><span class="pill">Помощь модерации</span><ul><li>Помогает модерировать под контролем модератора</li><li>Отвечает на вопросы участников</li><li>Не назначает тяжёлые наказания самостоятельно</li><li>Докладывает о спорных случаях</li></ul></div>
+  <div class="card"><h3>Вице-администратор</h3><span class="pill">Заместитель администрации</span><ul><li>Координирует работу персонала</li><li>Проверяет жалобы и отчёты</li><li>Может временно исполнять обязанности администратора</li><li>Не меняет ключевые правила без владельца</li></ul></div>
+  <div class="card"><h3>Владелец</h3><span class="pill">Главная ответственность</span><ul><li>Утверждает правила и состав персонала</li><li>Решает конфликты полномочий</li><li>Контролирует безопасность и доступы</li><li>Может пересмотреть любое решение</li></ul></div>
+ </div>
+</section>
+<section class="section" id="removal">
+ <h2>4. За что могут снять с должности</h2><p class="lead">Снятие должно быть соразмерным, с фиксацией причины и возможностью дать объяснение.</p>
+ <div class="grid two">
+  <div class="card"><h3>Модератор / вице-модератор</h3><ul><li>Выдача наказаний без причины или доказательств</li><li>Оскорбления, травля или провокации участников</li><li>Передача прав посторонним</li><li>Разглашение личных данных или служебной информации</li><li>Игнорирование обязанностей и длительное отсутствие без предупреждения</li><li>Систематическое превышение полномочий</li></ul></div>
+  <div class="card"><h3>Администратор / вице-администратор</h3><ul><li>Злоупотребление административными правами</li><li>Самовольное изменение правил или сроков наказаний</li><li>Сокрытие нарушений персонала или подделка отчётов</li><li>Конфликт интересов и предвзятое отношение</li><li>Раздача ролей и доступов без согласования</li><li>Повторное невыполнение обязанностей</li></ul></div>
+ </div>
+ <details><summary>Как проходит проверка перед снятием?</summary><ol><li>Фиксируется жалоба или факт нарушения.</li><li>Собираются сообщения, ссылки и другие допустимые доказательства.</li><li>Сотруднику дают возможность объясниться.</li><li>Владелец или уполномоченный администратор принимает решение.</li><li>Причина и дата снятия заносятся в журнал.</li></ol></details>
+</section>
+<section class="section" id="forms">
+ <h2>5. Анкеты на должности</h2><p class="lead">Заполните подходящую форму. Не указывайте пароли, номера телефонов, адреса и другие личные данные.</p>
+ <div class="grid two">
+  <div class="card"><h3>Заявка на вице-модератора / модератора</h3>
+   <form id="modForm">
+    <label>Имя или ник в Telegram<input required name="nick" maxlength="60" placeholder="@username или ник"></label>
+    <div class="form-grid"><label>Возрастная категория<select name="age" required><option value="">Выберите</option><option>До 14</option><option>14–17</option><option>18+</option></select></label><label>Желаемая роль<select name="role" required><option>Вице-модератор</option><option>Модератор</option></select></label></div>
+    <label>Часовой пояс и время активности<input required name="time" placeholder="Например: UTC+3, вечером"></label>
+    <label>Опыт модерации<textarea name="experience" placeholder="Где модерировали и какие задачи выполняли?"></textarea></label>
+    <label>Почему хотите вступить в команду?<textarea required name="why"></textarea></label>
+    <label>Как поступите при споре двух участников?<textarea required name="case"></textarea></label>
+    <button type="submit">Подготовить анкету</button><div class="status" role="status"></div>
+   </form>
+  </div>
+  <div class="card"><h3>Заявка на администратора / вице-администратора</h3>
+   <form id="adminForm">
+    <label>Имя или ник в Telegram<input required name="nick" maxlength="60" placeholder="@username или ник"></label>
+    <div class="form-grid"><label>Желаемая роль<select name="role"><option>Вице-администратор</option><option>Администратор</option></select></label><label>Опыт управления<input name="experience" placeholder="Кратко"></label></div>
+    <label>Сколько времени готовы уделять?<input required name="time" placeholder="Например: 1–2 часа в день"></label>
+    <label>Как будете контролировать работу модераторов?<textarea required name="control"></textarea></label>
+    <label>Как решите спорную жалобу на модератора?<textarea required name="case"></textarea></label>
+    <label>Почему вам можно доверить полномочия?<textarea required name="why"></textarea></label>
+    <button type="submit">Подготовить анкету</button><div class="status" role="status"></div>
+   </form>
+  </div>
+ </div>
+ <p class="notice">После подготовки анкета копируется в буфер обмена. Отправьте её владельцу или в официальный канал заявок. Сайт сам по себе не отправляет данные и не хранит их.</p>
+</section>
+<section class="section" id="appeal">
+ <h2>6. Апелляция наказания</h2><p class="lead">Апелляция — просьба повторно проверить мут, варн или бан. Подавайте её спокойно и по существу.</p>
+ <div class="card">
+  <form id="appealForm">
+   <div class="form-grid"><label>Ник / Telegram<input required name="nick" placeholder="@username"></label><label>Тип наказания<select name="punishment"><option>Мут</option><option>Варн</option><option>Временный бан</option><option>Постоянный бан</option></select></label></div>
+   <div class="form-grid"><label>Кто выдал наказание?<input name="staff" placeholder="Ник модератора (если известен)"></label><label>Дата наказания<input name="date" type="date"></label></div>
+   <label>Причина, указанная при наказании<textarea name="reason" required></textarea></label>
+   <label>Почему просите пересмотр?<textarea name="explanation" required></textarea></label>
+   <label>Ссылка на сообщение / доказательства (если есть)<input name="evidence" placeholder="Ссылка на сообщение или описание"></label>
+   <button type="submit">Подготовить апелляцию</button><div class="status" role="status"></div>
+  </form>
+ </div>
+ <div class="callout">Не отправляйте пароли, коды входа, документы или личные данные. Ложные и поддельные доказательства могут привести к отказу в апелляции.</div>
+</section>
+<section class="section" id="faq">
+ <h2>7. Частые вопросы</h2>
+ <details><summary>Сколько действует варн?</summary><p>В этом шаблоне — 30 дней. По истечении срока он считается неактивным, если администрация не установила иное для конкретного случая.</p></details>
+ <details><summary>Можно ли обжаловать постоянный бан?</summary><p>Да. Постоянный бан также можно обжаловать. Администрация проверяет обстоятельства и доказательства, но не гарантирует отмену.</p></details>
+ <details><summary>Может ли модератор снять бан?</summary><p>Только если это прямо разрешено внутренними полномочиями. Обычно пересмотр бана выполняет администратор или владелец.</p></details>
+ <details><summary>Сколько рассматривают анкету?</summary><p>Рекомендуемый срок ответа — до 7 календарных дней. Если набор закрыт, заявка может остаться без рассмотрения.</p></details>
+ <details><summary>Можно ли подать повторную заявку после отказа?</summary><p>Да, рекомендуемый период ожидания — 14 дней. Повторная заявка должна учитывать замечания комиссии.</p></details>
+ <details><summary>Что делать, если сотрудник нарушает правила?</summary><p>Подайте жалобу владельцу или администратору с датой, ссылками и кратким описанием. Не публикуйте личные данные.</p></details>
+</section>
+<section class="section">
+ <h2>8. Журнал изменений и контакты</h2>
+ <div class="card"><p><b>Версия:</b> 1.0 — базовый шаблон</p><p><b>Дата обновления:</b> <span id="today"></span></p><p><b>Владелец сообщества:</b> <span contenteditable="true" class="pill">Укажите ник владельца</span></p><p><b>Канал для заявок:</b> <span contenteditable="true" class="pill">Укажите ссылку или @username</span></p><p class="small">Перед публикацией замените шаблонные контакты, проверьте сроки и утвердите регламент. Изменения правил желательно объявлять заранее.</p></div>
+</section>
+</main>
+<footer class="footer">© <span id="year"></span> TG Community · Правила должны быть доступны каждому участнику.</footer>
+<script>
+document.getElementById('today').textContent=new Date().toLocaleDateString('ru-RU');
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('ruleSearch').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('#ruleList .rule').forEach(el=>el.classList.toggle('hidden',!el.textContent.toLowerCase().includes(q)))});
+function setupForm(id,title){const form=document.getElementById(id);form.addEventListener('submit',async e=>{e.preventDefault();const data=new FormData(form);let out=title+'\n\n';for(const [k,v] of data.entries())out+=k+': '+(v||'—')+'\n';out+='\nДата заполнения: '+new Date().toLocaleString('ru-RU');const status=form.querySelector('.status');try{await navigator.clipboard.writeText(out);status.textContent='Анкета скопирована. Теперь отправьте её владельцу или в официальный канал заявок.'}catch(err){status.textContent='Не удалось автоматически скопировать. Выделите данные формы и скопируйте вручную.'}status.style.display='block';});}
+setupForm('modForm','ЗАЯВКА НА ВИЦЕ-МОДЕРАТОРА / МОДЕРАТОРА');
+setupForm('adminForm','ЗАЯВКА НА АДМИНИСТРАТОРА / ВИЦЕ-АДМИНИСТРАТОРА');
+setupForm('appealForm','АПЕЛЛЯЦИЯ НАКАЗАНИЯ');
+</script>
+</body></html>
